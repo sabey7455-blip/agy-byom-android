@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AGY BYOM</string>
+    <string name="gateway_channel_name">BYOM Local Gateway</string>
+    <string name="gateway_channel_desc">Shows status while the local OpenAI-compatible gateway is running</string>
+</resources>
